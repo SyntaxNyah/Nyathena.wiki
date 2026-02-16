@@ -8,4 +8,4 @@ git clone https://github.com/SyntaxNyah/Nyathena.git
 
 cd Nyathena
 
-Then go build
+Then type go build
